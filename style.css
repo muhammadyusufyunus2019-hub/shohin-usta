@@ -126,6 +126,8 @@ h3 { font-size: clamp(21px, 1.8vw, 26px); line-height: 1.24; letter-spacing: -.0
 .contact dd { margin: 4px 0 0; font-size: clamp(20px, 1.8vw, 26px); font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
 .ring { transform: rotate(7deg); }
 .contact footer { grid-column: 1 / -1; font-size: 15px; }
+.credits { margin-top: 8px; max-width: 900px; font-size: 13px; line-height: 1.5; }
+.credits a { text-decoration: underline; text-underline-offset: 2px; }
 
 @media (max-width: 1180px) and (min-width: 901px) {
   :root { --pad: 48px; }
